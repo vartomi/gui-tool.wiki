@@ -1,1 +1,1 @@
-<a href="url"><img src="https://raw.githubusercontent.com/vartomi/gui-tool/master/gui_tool_logo.png" align="left" width="48" ></a>**GUI-TOOL** | MIT License Copyright © 2014 Tamás Várhegyi | supported by [codinum.com](https://www.codinum.com)
+<a href="#"><img src="https://raw.githubusercontent.com/vartomi/gui-tool/master/gui_tool_logo.png" align="left" width="48" ></a>**GUI-TOOL** | MIT License Copyright © 2014 Tamás Várhegyi | supported by [codinum.com](https://www.codinum.com)
