@@ -1,0 +1,1 @@
+**GUI-TOOL** | MIT License Copyright © 2014 Tamás Várhegyi | supported by [codinum.com](https://www.codinum.com)
