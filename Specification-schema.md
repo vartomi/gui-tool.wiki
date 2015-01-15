@@ -12,7 +12,7 @@ The UI elements, that are visible for end-users, are views. They can contain tab
 ```yaml
 -
         name: ExampleView
-        alias: personlist
+        alias: exampleview
         design: 
             title: EView
             type: grid
@@ -29,4 +29,25 @@ ExtJS use models and stores for representing data. The example shows how you can
 
 <a href="use-cases"></a>
 ###Use cases
-In usual cases controllers manage functionalities of application that represent use cases.
+In usual cases controllers manage functionalities of application that represent use cases. The example shows how you can describe a simple use case. For this use case you need to describe a view with a button `show`. This button will get an id `showBtn`, so you can it use in the controller functionalities.
+```yaml
+-
+        name: ExampleView
+        alias: exampleview
+        design:
+            title: Use case example
+            type: form
+        buttons: [show]
+```
+
+Now you can use aliases and ids for creating use cases.
+
+```yaml
+-
+        type: click
+        on: exampleview.#showBtn
+        do:
+            -
+                cmd: show
+                msg: Welcome in gui-tool's world!
+```
