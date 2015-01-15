@@ -5,6 +5,18 @@ Gui-tool uses MVC architectural pattern in creation of ExtJS application. The sp
 [Models](#models)<br/>
 [Use cases](#use-cases)
 
+###Main structure of specification files
+A specification file should contain the following parts. **They are required!**
+```yaml
+extTheme: # extjs theme name
+
+layout: # position of elements described row by row with their aliases, for example
+    - "elementAtTopLeft|elementAtTopMiddle|elementAtTopRight"
+    - "elementAtMiddleLeft|elementAtMiddle|elementAtMiddleRight"
+    - "elementAtBottomLeft|elementAtBottomMiddle|elementAtBottomRight"
+
+views: # view components
+```
 
 <a href="views"></a>
 ###Views
