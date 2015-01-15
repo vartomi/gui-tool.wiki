@@ -10,7 +10,8 @@ A specification file should contain the following parts. **They are required!**
 ```yaml
 extTheme: # extjs theme name
 
-layout: # position of elements described row by row with their aliases, for example
+layout: # position of elements described row by row with their aliases
+        # for example
     - "elementAtTopLeft|elementAtTopMiddle|elementAtTopRight"
     - "elementAtMiddleLeft|elementAtMiddle|elementAtMiddleRight"
     - "elementAtBottomLeft|elementAtBottomMiddle|elementAtBottomRight"
