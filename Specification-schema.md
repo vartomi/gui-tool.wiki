@@ -2,7 +2,8 @@ Gui-tool uses MVC architectural pattern in creation of ExtJS application. The sp
 
 **Schema elements:**<br/>
 [Views](#views)<br/>
-[Models](#models)
+[Models](#models)<br/>
+[Use cases](#use-cases)
 
 
 <a href="views"></a>
@@ -25,3 +26,7 @@ ExtJS use models and stores for representing data. The example shows how you can
         proxy: http://host:port/to/get/resources
         fields: [firstName, lastName]        
 ```
+
+<a href="use-cases"></a>
+###Use cases
+In usual cases controllers manage functionalities of application that represent use cases.
