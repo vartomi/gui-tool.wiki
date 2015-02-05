@@ -26,7 +26,7 @@ The UI elements, that are visible for end-users, are views. They can contain tab
 -
         name: ExampleView
         alias: exampleview
-        design: 
+        layout: 
             title: EView
             type: grid
 ```
@@ -47,7 +47,7 @@ In usual cases controllers manage functionalities of application that represent 
 -
         name: ExampleView
         alias: exampleview
-        design:
+        layout:
             title: Use case example
             type: form
         buttons: [show]
