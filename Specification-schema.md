@@ -44,12 +44,17 @@ ExtJS use models and stores for representing data. The example shows how you can
 ###Use cases
 In usual cases controllers manage functionalities of application that represent use cases. The example shows how you can describe a simple use case. For this use case you need to describe a view with a button `show`. This button will get an id `showBtn`, so you can it use in the controller functionalities.
 ```yaml
--
+- 
         name: ExampleView
         alias: exampleview
         layout:
             title: Use case example
             type: form
+        content:
+            -
+                name: ExampleField
+                layout:
+                    type: text
         buttons: [show]
 ```
 
