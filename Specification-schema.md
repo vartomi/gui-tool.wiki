@@ -24,11 +24,13 @@ views: # view components
 The UI elements, that are visible for end-users, are views. They can contain tables, forms, dialogs. The example shows how you can describe a simple view component in specification file.
 ```yaml
 -
-        name: ExampleView
-        alias: exampleview
+        name: ExampleGrid
+        alias: examplegrid
         layout: 
-            title: EView
+            title: Grid example
             type: grid
+        dataContent:
+            model: ExampleModel
 ```
 <a href="models"></a>
 ###Models
