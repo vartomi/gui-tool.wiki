@@ -1,7 +1,3 @@
-<video width="320" height="240" controls>
-  <source src="https://raw.githubusercontent.com/vartomi/gui-tool/master/wiki.webm" type="video/webm">
-  Your browser does not support the video tag.
-</video>
 Gui-tool uses MVC architectural pattern in creation of ExtJS application. The specification schema tries to be simple and closer to human language.
 
 **Schema elements:**<br/>
