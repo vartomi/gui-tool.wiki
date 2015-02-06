@@ -1,9 +1,9 @@
 Gui-tool uses MVC architectural pattern in creation of ExtJS application. The specification schema tries to be simple and closer to human language.
 
-**Schema elements:**<br/>
-[Views](#views)<br/>
-[Models](#models)<br/>
-[Use cases](#use-cases)
+**Schema elements summary:**<br/>
+- [Views](#views)
+- [Models](#models)
+- [Use cases](#use-cases)
 
 ###Main structure of specification files
 A specification file should contain the following parts. **They are required!**
@@ -18,6 +18,8 @@ layout: # position of elements described row by row with their aliases
 
 views: # view components
 ```
+
+> <a href="#">Syntax and semantic of gui-tool schema</a>
 
 <a href="views"></a>
 ###Views
@@ -42,6 +44,13 @@ ExtJS use models and stores for representing data. The example shows how you can
         fields: [firstName, lastName]        
 ```
 
+There is an alternative solution to use mock data without already existed servers. The proxy field can be given with `mock:number` value to use auto-generated mock data by gui-tool with number of records.
+```yaml
+-
+        name: ExampleModel
+        proxy: mock:10
+        fields: [firstName, lastName]  
+```
 <a href="use-cases"></a>
 ###Use cases
 In usual cases controllers manage functionalities of application that represent use cases. The example shows how you can describe a simple use case. For this use case you need to describe a view with a button `show`. This button will get an id `showBtn`, so you can it use in the controller functionalities.
