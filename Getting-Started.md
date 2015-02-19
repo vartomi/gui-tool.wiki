@@ -1,5 +1,3 @@
-##**Getting Started**
-
 Before you start it, please check the [requirements](#requirements)!
 
  1.  Install gui-tool with npm in console.
