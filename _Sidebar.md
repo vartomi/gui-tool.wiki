@@ -1,1 +1,1 @@
-<a href="http://badge.fury.io/js/gui-tool"><img src="https://badge.fury.io/js/gui-tool.svg" alt="npm version" height="18">**gui-tool**</a>
+<a href="http://badge.fury.io/js/gui-tool"><img src="https://badge.fury.io/js/gui-tool.svg" alt="npm version" height="18"></a>
