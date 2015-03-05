@@ -25,3 +25,5 @@ This page contains the available commands and option flags of gui-tool.
 <h6> Options, flags:</h6>
 - `--force` or `-f` - optional flag to allow overwriting of existing ExtJS sources (e.g. `app` directory)
 <pre>$ gui-tool generate <b>-f</b></pre>
+- `--compile` or `-c` - optional flag to build ExtJS application with Sencha Cmd
+<pre>$ gui-tool generate <b>-c</b></pre>
