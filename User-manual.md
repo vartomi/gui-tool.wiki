@@ -4,7 +4,7 @@ This page contains the available commands and option flags of gui-tool.
 - [init](#init)
 - [generate](#generate)
 - [run](#run)
-- test
+- [test](#test)
 
 -------------
 
@@ -47,3 +47,11 @@ This page contains the available commands and option flags of gui-tool.
 <pre>$ gui-tool run <b>-q</b></pre>
 - `--prod` or `-p` - optional flag to start the production server with built ExtJS application
 <pre>$ gui-tool run <b>-p</b></pre>
+
+<a name="test"></a>
+<h5>$ gui-tool test</h5>
+> Open the Siesta test page in browser.
+
+<h6> Options, flags:</h6>
+- `--run` or `-r` - optional flag to run the Siesta tests in console with help of phantomJS (Siesta Standard version is required)
+<pre>$ gui-tool run <b>-r</b></pre>
