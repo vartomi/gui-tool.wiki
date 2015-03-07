@@ -3,7 +3,7 @@ This page contains the available commands and option flags of gui-tool.
 ###gui-tool
 - [init](#init)
 - [generate](#generate)
-- run
+- [run](#run)
 - test
 
 -------------
@@ -35,3 +35,15 @@ This page contains the available commands and option flags of gui-tool.
 <pre>$ gui-tool generate <b>-c</b></pre>
 - `--spec` or `-s` - optional flag to set name of the specification file that should be used for generation, gui-tool will look up in the specification folder
 <pre>$ gui-tool generate <b>-s gui.yml</b></pre>
+
+<a name="run"></a>
+<h5>$ gui-tool run</h5>
+> Run the application web server and open it in browser.
+
+<h6> Options, flags:</h6>
+- `--watch` or `-w` - optional flag to watch the last used specification file, and when it's changed, the application will be regenerated and browser will refresh the application
+<pre>$ gui-tool run <b>-w</b></pre>
+- `--quiet` or `-q` - optional flag to avoid opening browser
+<pre>$ gui-tool run <b>-q</b></pre>
+- `--prod` or `-p` - optional flag to start the production server with built ExtJS application
+<pre>$ gui-tool run <b>-p</b></pre>
