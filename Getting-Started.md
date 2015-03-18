@@ -60,5 +60,5 @@ Before you start it, please check the [requirements](#requirements)!
 ##**Requirements**
 
  - unix based commandline tool, e.g. on Windows a [Git Bash](http://git-scm.com/downloads)
- - [node.js with npm](http://nodejs.org/download/) (**> v0.10.28**)
- - [Sencha Cmd](http://www.sencha.com/products/sencha-cmd/download) (**> v5.1.0.26**)
+ - [node.js with npm](http://nodejs.org/download/) (**>= v0.10**)
+ - [Sencha Cmd](http://www.sencha.com/products/sencha-cmd/download) (**>= v5.1.0.26**)
