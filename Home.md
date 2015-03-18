@@ -17,7 +17,7 @@ Linux  | 0.10 | 4.2.1 | auto
 Linux  | 0.11 | 4.2.1 | auto
 Linux  | 0.12 | 4.2.1 | auto
 Linux  | 0.10 | 5.1.0 | auto
-Linux  | 0.10 | 5.1.0 | auto
-Linux  | 0.10 | 5.1.0 | auto
+Linux  | 0.11 | 5.1.0 | auto
+Linux  | 0.12 | 5.1.0 | auto
 Windows| 0.12 | 4.2.1 | manual
 Windows| 0.12 | 5.1.0 | manual
