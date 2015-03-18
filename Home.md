@@ -6,7 +6,7 @@
 - [User manual](https://github.com/vartomi/gui-tool/wiki/User-manual)
 
 
-Tested in the following environments:
+**gui-tool is tested in the following environments:**
 
 OS  | Node.js | ExtJS | type
 ------ | ---- | ----- | ----
