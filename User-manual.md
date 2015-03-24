@@ -13,16 +13,18 @@ This page contains the available commands and option flags of gui-tool.
 > Initialize a new gui-tool project from scratch.
 
 <h6> Options, flags:</h6>
-- `[name]` - optional argument for init command
-<pre>$ gui-tool init <b>projectname</b></pre>
+- `<name>` - required argument for init command, it will be the name of the ExtJS application
+<pre>$ gui-tool init <b>appname</b></pre>
+- `[dir]` - optional argument for init command, if it is set, then the gui-tool project will be initialized in a new directory with given name
+<pre>$ gui-tool init appname <b>projectname</b></pre>
 - `--reset` or `-r` - optional flag to re-initialize the project from zero, it will remove the existing project directory
-<pre>$ gui-tool init <b>-r</b></pre>
+<pre>$ gui-tool init appname <b>-r</b></pre>
 - `--extversion` or `-x` - optional flag to set the version of ExtJS, it will be used for the generation of the application (4.2.1 or 5.1.0)
-<pre>$ gui-tool init <b>-x 5</b></pre>
+<pre>$ gui-tool init appname <b>-x 5</b></pre>
 - `--extjs` or `-e` - optional flag to set path of existing ExtJS SDK, gui-tool will skip the download phase of ExtJS and will generate the project with the given ExtJS
-<pre>$ gui-tool init <b>-e /path/to/extjs</b></pre>
+<pre>$ gui-tool init appname <b>-e /path/to/extjs</b></pre>
 - `--siesta` or `-s` - optional flag to set path of existing Siesta source, gui-tool will skip the download phase of Siesta and will generate the project with the given Siesta version
-<pre>$ gui-tool init <b>-s /path/to/siesta</b></pre>
+<pre>$ gui-tool init appname <b>-s /path/to/siesta</b></pre>
 
 <a name="generate"></a>
 <h5>$ gui-tool generate</h5>
