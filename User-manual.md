@@ -52,8 +52,15 @@ This page contains the available commands and option flags of gui-tool.
 
 <a name="test"></a>
 <h5>$ gui-tool test</h5>
-> Open the Siesta test page in browser.
+> Test the created prototype application in different ways:
+  - You can open the Siesta test page of the application or run the tests in console with help of phantomJS
+  - You can create screenshots about the application in Chrome, Firefox, Internet Explorer with 1024x768, 1366x768, 1920x1080 resolutions
 
 <h6> Options, flags:</h6>
-- `--run` or `-r` - optional flag to run the Siesta tests in console with help of phantomJS (Siesta Standard version is required)
-<pre>$ gui-tool run <b>-r</b></pre>
+- `<command>` - required argument for test command, it can be `run` or `screen`
+    - `run` - Open the test page in the browser and/or run the tests in console
+      <pre>$ gui-tool test <b>run</b></pre>
+    - `--run` or `-r` - optional flag to run the Siesta tests in console with help of phantomJS (Siesta Standard version is required)
+      <pre>$ gui-tool test <b>run -r</b></pre>
+    - `screen` - Create screenshots about the application into `screenshots` folder
+      <pre>$ gui-tool test <b>screen</b></pre>
