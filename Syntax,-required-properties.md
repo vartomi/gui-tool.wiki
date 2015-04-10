@@ -1,1 +1,3 @@
 The gui-tool's specification file has an own schema with YAML syntax. There are some required and a lot of optional properties, which can be specified.
+
+...
